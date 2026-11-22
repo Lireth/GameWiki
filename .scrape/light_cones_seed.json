@@ -1698,5 +1698,25 @@
     "releaseDate": "2026-09-28",
     "releaseVersion": "4.6",
     "image": "/cones/献给明日的色彩.png"
+  },
+  {
+    "id": "当第一声「阿哈」响起",
+    "name": "当第一声「阿哈」响起",
+    "rarity": 5,
+    "path": "joviality",
+    "acquisition": "limitedWarp",
+    "releaseDate": "2026-11-11",
+    "releaseVersion": "4.7",
+    "image": "/cones/当第一声「阿哈」响起.png"
+  },
+  {
+    "id": "在世界尽头相会吧！",
+    "name": "在世界尽头相会吧！",
+    "rarity": 4,
+    "path": "joviality",
+    "acquisition": "quest",
+    "releaseDate": "2026-11-11",
+    "releaseVersion": "4.7",
+    "image": "/cones/在世界尽头相会吧！.png"
   }
 ]

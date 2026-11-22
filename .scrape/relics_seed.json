@@ -808,6 +808,25 @@
     ]
   },
   {
+    "id": "神的瞬息欢愉",
+    "name": "神的瞬息欢愉",
+    "category": "planar",
+    "rarity": 5,
+    "effect2": "使装备者的速度提高6%。当装备者的欢愉度大于等于40%时，进入战斗时立刻使行动提前40%。",
+    "releaseVersion": "4.7",
+    "pieces": [
+      {
+        "slot": "sphere",
+        "name": "瞬息欢愉的永恒舞台"
+      },
+      {
+        "slot": "rope",
+        "name": "瞬息欢愉的魔术道具"
+      }
+    ],
+    "image": "/relics/神的瞬息欢愉.png"
+  },
+  {
     "id": "生命的翁瓦克",
     "name": "生命的翁瓦克",
     "category": "planar",
@@ -1064,6 +1083,25 @@
         "name": "螺丝星的环星孔带"
       }
     ]
+  },
+  {
+    "id": "亚空异容所",
+    "name": "亚空异容所",
+    "category": "planar",
+    "rarity": 5,
+    "effect2": "使装备者的速度提高6%，当装备者的速度大于等于145时，进入战斗后使我方全体击破特攻提高18%，该效果无法叠加。",
+    "releaseVersion": "4.7",
+    "pieces": [
+      {
+        "slot": "sphere",
+        "name": "异容所的深黯裂隙"
+      },
+      {
+        "slot": "rope",
+        "name": "异容所的负向胶卷"
+      }
+    ],
+    "image": "/relics/亚空异容所.png"
   },
   {
     "id": "妖精织梦的乐园",

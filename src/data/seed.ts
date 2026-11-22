@@ -5,7 +5,7 @@ import type { Character, LightCone, NewsEvent, RelicSet } from '../db/types';
  *  种子数据文件（由 .scrape 脚本生成，勿直接手改）
  * ============================================================
  *  生成方式：node .scrape/scrape_wiki.cjs && node .scrape/gen_seed_ts.cjs
- *  当前规模：角色 93 · 光锥 170 · 遗器 62 · 资讯 580（抓取日期 2026-11-10，仅含已实装内容）。
+ *  当前规模：角色 94 · 光锥 172 · 遗器 64 · 资讯 592（抓取日期 2026-11-22，仅含已实装内容）。
  *  页面不写死任何游戏数据，所有数据从这里录入 IndexedDB；
  *  字段与类型说明见 README.md 和 src/db/types.ts。
  *  种子内容变化由启动时的内容指纹自动检测，在「数据管理」中删除过的
@@ -1698,6 +1698,24 @@ export const characterSeed: Character[] = [
     ],
     avatar: "/avatars/真珠.png",
     description: "点染星月，描摹万象，文明的遗珠重焕光彩。\n因解析艺术而诞生，她追寻美的极境，却从未失却「存护」的底色：\n历经洗礼，她会收获怎样的「真珠」？\n==========\n阿哈！特别庆祝真珠获得：\n✧「我在银河修文物」第1名 ✧\n✧「我就在这稳稳地接住你」第1名 ✧\n==========",
+  },
+  {
+    id: "星神★阿哈",
+    name: "星神★阿哈",
+    rarity: 5,
+    path: "joviality",
+    element: "quantum",
+    faction: "银河",
+    camp: "银河",
+    gender: "female",
+    bodyType: "youngFemale",
+    releaseDate: "2026-11-11",
+    releaseVersion: "4.7",
+    aliases: [
+      "Aeon★Aha",
+    ],
+    avatar: "/avatars/星神★阿哈.png",
+    description: "啼哭与欢笑交织，死寂的银河在闹剧中破晓。\n再次登上命途的舞台，撕下神的面具，谁是阿哈？我才阿哈！\n去游戏，去愚弄，去狩猎，敬请见证——人神共舞的即兴巡演！\n==========\n阿哈！隆重介绍星神★阿哈为：\n✧「星神最严厉的母亲」第1名 ✧\n✧「阿哈反买别墅靠海」第1名 ✧\n✧「想你想得头都掉了」第1名 ✧\n==========",
   },
 ];
 
@@ -3403,6 +3421,26 @@ export const lightConeSeed: LightCone[] = [
     releaseVersion: "4.6",
     image: "/cones/献给明日的色彩.png",
   },
+  {
+    id: "当第一声「阿哈」响起",
+    name: "当第一声「阿哈」响起",
+    rarity: 5,
+    path: "joviality",
+    acquisition: "limitedWarp",
+    releaseDate: "2026-11-11",
+    releaseVersion: "4.7",
+    image: "/cones/当第一声「阿哈」响起.png",
+  },
+  {
+    id: "在世界尽头相会吧！",
+    name: "在世界尽头相会吧！",
+    rarity: 4,
+    path: "joviality",
+    acquisition: "quest",
+    releaseDate: "2026-11-11",
+    releaseVersion: "4.7",
+    image: "/cones/在世界尽头相会吧！.png",
+  },
 ];
 
 /** 遗器套装种子数据 —— 抓取自 Wiki「遗器图鉴」，效果文本已去除富文本标记。 */
@@ -4216,6 +4254,25 @@ export const relicSeed: RelicSet[] = [
     ],
   },
   {
+    id: "神的瞬息欢愉",
+    name: "神的瞬息欢愉",
+    category: "planar",
+    rarity: 5,
+    effect2: "使装备者的速度提高6%。当装备者的欢愉度大于等于40%时，进入战斗时立刻使行动提前40%。",
+    releaseVersion: "4.7",
+    pieces: [
+      {
+        slot: "sphere",
+        name: "瞬息欢愉的永恒舞台",
+      },
+      {
+        slot: "rope",
+        name: "瞬息欢愉的魔术道具",
+      },
+    ],
+    image: "/relics/神的瞬息欢愉.png",
+  },
+  {
     id: "生命的翁瓦克",
     name: "生命的翁瓦克",
     category: "planar",
@@ -4472,6 +4529,25 @@ export const relicSeed: RelicSet[] = [
         name: "螺丝星的环星孔带",
       },
     ],
+  },
+  {
+    id: "亚空异容所",
+    name: "亚空异容所",
+    category: "planar",
+    rarity: 5,
+    effect2: "使装备者的速度提高6%，当装备者的速度大于等于145时，进入战斗后使我方全体击破特攻提高18%，该效果无法叠加。",
+    releaseVersion: "4.7",
+    pieces: [
+      {
+        slot: "sphere",
+        name: "异容所的深黯裂隙",
+      },
+      {
+        slot: "rope",
+        name: "异容所的负向胶卷",
+      },
+    ],
+    image: "/relics/亚空异容所.png",
   },
   {
     id: "妖精织梦的乐园",
@@ -9645,6 +9721,109 @@ export const newsEventSeed: NewsEvent[] = [
     endDate: "2026-11-10",
     version: "4.6",
     relatedLightConeId: "灼尽炼狱的新骸",
+  },
+  {
+    id: "ev-banner-c-4.7-1-1-星神★阿哈",
+    type: "banner",
+    title: "愚戏众星",
+    date: "2026-11-11",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedCharacterId: "星神★阿哈",
+  },
+  {
+    id: "ev-banner-c-4.7-1-2-火花",
+    type: "banner",
+    title: "角色活动跃迁 · 火花",
+    date: "2026-11-11",
+    endDate: "2026-12-02",
+    version: "4.7",
+    relatedCharacterId: "火花",
+  },
+  {
+    id: "ev-banner-c-4.7-1-2-爻光",
+    type: "banner",
+    title: "角色活动跃迁 · 爻光",
+    date: "2026-11-11",
+    endDate: "2026-12-02",
+    version: "4.7",
+    relatedCharacterId: "爻光",
+  },
+  {
+    id: "ev-banner-c-4.7-1-2-银狼LV.999",
+    type: "banner",
+    title: "角色活动跃迁 · 银狼LV.999",
+    date: "2026-11-11",
+    endDate: "2026-12-02",
+    version: "4.7",
+    relatedCharacterId: "银狼LV.999",
+  },
+  {
+    id: "ev-banner-lc-4.7-1-1-当第一声「阿哈」响起",
+    type: "banner",
+    title: "光锥活动跃迁 · 当第一声「阿哈」响起",
+    date: "2026-11-11",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedLightConeId: "当第一声「阿哈」响起",
+  },
+  {
+    id: "ev-banner-lc-4.7-1-2-当她决定看见",
+    type: "banner",
+    title: "光锥活动跃迁 · 当她决定看见",
+    date: "2026-11-11",
+    endDate: "2026-12-02",
+    version: "4.7",
+    relatedLightConeId: "当她决定看见",
+  },
+  {
+    id: "ev-banner-lc-4.7-1-2-欢迎来到银河城",
+    type: "banner",
+    title: "光锥活动跃迁 · 欢迎来到银河城",
+    date: "2026-11-11",
+    endDate: "2026-12-02",
+    version: "4.7",
+    relatedLightConeId: "欢迎来到银河城",
+  },
+  {
+    id: "ev-banner-lc-4.7-1-2-花花世界迷人眼",
+    type: "banner",
+    title: "光锥活动跃迁 · 花花世界迷人眼",
+    date: "2026-11-11",
+    endDate: "2026-12-02",
+    version: "4.7",
+    relatedLightConeId: "花花世界迷人眼",
+  },
+  {
+    id: "ev-char-星神★阿哈",
+    type: "character",
+    title: "星神★阿哈 实装",
+    date: "2026-11-11",
+    version: "4.7",
+    relatedCharacterId: "星神★阿哈",
+  },
+  {
+    id: "ev-cone-在世界尽头相会吧！",
+    type: "lightcone",
+    title: "在世界尽头相会吧！ 实装",
+    date: "2026-11-11",
+    version: "4.7",
+    relatedLightConeId: "在世界尽头相会吧！",
+  },
+  {
+    id: "ev-cone-当第一声「阿哈」响起",
+    type: "lightcone",
+    title: "当第一声「阿哈」响起 实装",
+    date: "2026-11-11",
+    version: "4.7",
+    relatedLightConeId: "当第一声「阿哈」响起",
+  },
+  {
+    id: "ev-version-4.7",
+    type: "version",
+    title: "v4.7 版本更新",
+    date: "2026-11-11",
+    version: "4.7",
   },
 ];
 
