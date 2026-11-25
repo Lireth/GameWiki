@@ -5,7 +5,7 @@ import type { Character, LightCone, NewsEvent, RelicSet } from '../db/types';
  *  种子数据文件（由 .scrape 脚本生成，勿直接手改）
  * ============================================================
  *  生成方式：node .scrape/scrape_wiki.cjs && node .scrape/gen_seed_ts.cjs
- *  当前规模：角色 94 · 光锥 172 · 遗器 64 · 资讯 592（抓取日期 2026-11-22，仅含已实装内容）。
+ *  当前规模：角色 94 · 光锥 172 · 遗器 64 · 资讯 592（抓取日期 2026-11-25，仅含已实装内容）。
  *  页面不写死任何游戏数据，所有数据从这里录入 IndexedDB；
  *  字段与类型说明见 README.md 和 src/db/types.ts。
  *  种子内容变化由启动时的内容指纹自动检测，在「数据管理」中删除过的
@@ -4260,6 +4260,7 @@ export const relicSeed: RelicSet[] = [
     rarity: 5,
     effect2: "使装备者的速度提高6%。当装备者的欢愉度大于等于40%时，进入战斗时立刻使行动提前40%。",
     releaseVersion: "4.7",
+    image: "/relics/神的瞬息欢愉.png",
     pieces: [
       {
         slot: "sphere",
@@ -4270,7 +4271,6 @@ export const relicSeed: RelicSet[] = [
         name: "瞬息欢愉的魔术道具",
       },
     ],
-    image: "/relics/神的瞬息欢愉.png",
   },
   {
     id: "生命的翁瓦克",
@@ -4537,6 +4537,7 @@ export const relicSeed: RelicSet[] = [
     rarity: 5,
     effect2: "使装备者的速度提高6%，当装备者的速度大于等于145时，进入战斗后使我方全体击破特攻提高18%，该效果无法叠加。",
     releaseVersion: "4.7",
+    image: "/relics/亚空异容所.png",
     pieces: [
       {
         slot: "sphere",
@@ -4547,7 +4548,6 @@ export const relicSeed: RelicSet[] = [
         name: "异容所的负向胶卷",
       },
     ],
-    image: "/relics/亚空异容所.png",
   },
   {
     id: "妖精织梦的乐园",
