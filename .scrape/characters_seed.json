@@ -1691,9 +1691,9 @@
     "path": "joviality",
     "element": "quantum",
     "faction": "银河",
-    "camp": "银河",
+    "camp": "欢愉",
     "gender": "female",
-    "bodyType": "youngFemale",
+    "bodyType": "adultFemale",
     "releaseDate": "2026-11-11",
     "releaseVersion": "4.7",
     "aliases": [
