@@ -5,7 +5,7 @@ import type { Character, LightCone, NewsEvent, RelicSet } from '../db/types';
  *  种子数据文件（由 .scrape 脚本生成，勿直接手改）
  * ============================================================
  *  生成方式：node .scrape/scrape_wiki.cjs && node .scrape/gen_seed_ts.cjs
- *  当前规模：角色 94 · 光锥 172 · 遗器 64 · 资讯 592（抓取日期 2026-12-01，仅含已实装内容）。
+ *  当前规模：角色 94 · 光锥 172 · 遗器 64 · 资讯 598（抓取日期 2026-12-19，仅含已实装内容）。
  *  页面不写死任何游戏数据，所有数据从这里录入 IndexedDB；
  *  字段与类型说明见 README.md 和 src/db/types.ts。
  *  种子内容变化由启动时的内容指纹自动检测，在「数据管理」中删除过的
@@ -9824,6 +9824,60 @@ export const newsEventSeed: NewsEvent[] = [
     title: "v4.7 版本更新",
     date: "2026-11-11",
     version: "4.7",
+  },
+  {
+    id: "ev-banner-c-4.7-2-2-丹恒•饮月",
+    type: "banner",
+    title: "角色活动跃迁 · 丹恒•饮月",
+    date: "2026-12-02",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedCharacterId: "丹恒•饮月",
+  },
+  {
+    id: "ev-banner-c-4.7-2-2-景元",
+    type: "banner",
+    title: "角色活动跃迁 · 景元",
+    date: "2026-12-02",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedCharacterId: "景元",
+  },
+  {
+    id: "ev-banner-c-4.7-2-2-黄泉",
+    type: "banner",
+    title: "角色活动跃迁 · 黄泉",
+    date: "2026-12-02",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedCharacterId: "黄泉",
+  },
+  {
+    id: "ev-banner-lc-4.7-2-2-拂晓之前",
+    type: "banner",
+    title: "光锥活动跃迁 · 拂晓之前",
+    date: "2026-12-02",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedLightConeId: "拂晓之前",
+  },
+  {
+    id: "ev-banner-lc-4.7-2-2-比阳光更明亮的",
+    type: "banner",
+    title: "光锥活动跃迁 · 比阳光更明亮的",
+    date: "2026-12-02",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedLightConeId: "比阳光更明亮的",
+  },
+  {
+    id: "ev-banner-lc-4.7-2-2-行于流逝的岸",
+    type: "banner",
+    title: "光锥活动跃迁 · 行于流逝的岸",
+    date: "2026-12-02",
+    endDate: "2026-12-22",
+    version: "4.7",
+    relatedLightConeId: "行于流逝的岸",
   },
 ];
 
