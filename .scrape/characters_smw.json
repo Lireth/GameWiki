@@ -4728,7 +4728,9 @@
           "外文名": [
             "Silver Wolf LV.999"
           ],
-          "称号": [],
+          "称号": [
+            "星核猎手「@封禁玩家」"
+          ],
           "稀有度": [
             "5星"
           ],
@@ -4741,7 +4743,9 @@
           "阵营": [
             "星核猎手"
           ],
-          "派系": [],
+          "派系": [
+            "星核猎手"
+          ],
           "性别": [
             "女"
           ],
@@ -5468,11 +5472,11 @@
     "serializer": "SMW\\Serializers\\QueryResultSerializer",
     "version": 2,
     "meta": {
-      "hash": "8242fb464baca23ef922eb68339db478",
+      "hash": "beee42f38a2dcbd8199b25c891e0c2c1",
       "count": 107,
       "offset": 0,
       "source": "",
-      "time": "0.101076"
+      "time": "0.103925"
     }
   }
 }
